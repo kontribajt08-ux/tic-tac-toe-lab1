@@ -1,4 +1,5 @@
 using System;
+// Вторая версия: кастомизация и счётчик побед
 
 class TicTacToeV2
 {
